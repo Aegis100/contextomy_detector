@@ -1,0 +1,18 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Cache files
+cache/
+
+# Output files (optional - uncomment to ignore)
+# *_notes.tsv
+# *_contextomies.tsv
+# *.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
